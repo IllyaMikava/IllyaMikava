@@ -22,7 +22,7 @@
 
 <br>
 
-<h2 align="center">🎓 Education</h2>
+<h2 align="center">Education</h2>
 
 <table align="center">
   <tr>
